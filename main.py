@@ -150,7 +150,7 @@ async def button_click(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
         if action == "read":
             if not row or row[0] != "present":
-                await query.answer(
+               (
                     "اختاري حاضرة أولاً 🌷",
                     show_alert=True,
                 )
