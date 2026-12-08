@@ -150,11 +150,12 @@ async def button_click(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
         if action == "read":
             if not row or row[0] != "present":
-               (
+                await query.answer(
                     "اختاري حاضرة أولاً 🌷",
                     show_alert=True,
                 )
                 return
+     
             db.execute("""
                 UPDATE students SET read_done=1
                 WHERE chat_id=? AND user_id=?
