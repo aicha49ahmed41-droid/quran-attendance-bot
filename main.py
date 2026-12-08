@@ -203,7 +203,7 @@ def main():
     app.job_queue.run_daily(
         weekly_list,
         time=time(hour=9, minute=30, tzinfo=TZ),
-        days=(2,),
+        days=(3,),
         name="weekly_attendance",
     )
 
